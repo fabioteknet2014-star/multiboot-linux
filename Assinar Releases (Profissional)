@@ -1,0 +1,3 @@
+gpg --full-generate-key
+git tag -s v1.0 -m "Signed release"
+git push origin v1.0
