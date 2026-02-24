@@ -1,0 +1,40 @@
+# Multiboot Linux
+
+Advanced MultiBoot USB Creator  
+GPT • Secure Boot • Multi-ISO • Persistence • Rollback
+
+## Features
+
+- Automatic GPT Partitioning
+- BIOS + UEFI Boot Support
+- Secure Boot Compatible
+- Multi-ISO Dynamic Detection
+- Persistent Storage Support
+- USB Update System
+- Safe Rollback Protection
+
+## Installation
+
+### Debian / Ubuntu
+
+sudo dpkg -i multiboot-linux_0.5_amd64.deb
+
+## Development
+
+Engine located in:
+
+engine/
+
+GUI located in:
+
+gui/
+
+## Roadmap
+
+- v0.6 USB Engine Stable
+- v0.9 Release Candidate
+- v1.0 Production Stable
+
+## License
+
+MIT
